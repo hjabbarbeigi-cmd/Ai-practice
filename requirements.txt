@@ -1,0 +1,30 @@
+# ============ Core ============
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+python-dotenv
+
+# ============ Computer Vision ============
+opencv-python
+Pillow
+face_recognition
+pyautogui
+
+# ============ Audio & Speech ============
+pyaudio
+SpeechRecognition
+wavefile
+
+# ============ LLM / NLP ============
+openai
+transformers
+torch
+huggingface_hub
+nltk
+
+# ============ Web Scraping ============
+requests
+beautifulsoup4
+scrapy

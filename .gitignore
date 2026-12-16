@@ -1,0 +1,47 @@
+
+#### ۳. محتوای `.gitignore`
+```gitignore
+# ============ Python ============
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# ============ Virtual environments ============
+venv/
+.venv/
+env/
+ENV/
+
+# ============ Environment / Secrets ============
+.env
+.env.local
+*.key
+
+# ============ Jupyter ============
+.ipynb_checkpoints/
+
+# ============ IDEs ============
+.vscode/
+.idea/
+*.swp
+*~
+
+# ============ OS ============
+.DS_Store
+Thumbs.db
+
+# ============ Models (large, downloaded separately) ============
+models/
+smollm2_360m/
+*.h5
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# ============ Runtime outputs ============
+output/
+output.wav
+img.jpg
